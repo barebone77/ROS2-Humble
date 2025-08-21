@@ -1,0 +1,21 @@
+# Build files
+build/
+devel/
+install/
+
+# ROS specific
+*.bag
+*.pyc
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Log files
+log/*
+!log/.gitkeep
+
+# Temporary files
+*~
